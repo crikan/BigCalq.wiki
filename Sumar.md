@@ -7,7 +7,7 @@ Pasos a seguir:
 
 ![sumar](https://github.com/crikan/BigCalq/blob/master/imagenes/suma.JPG)
 
-Te aparecerá el resultado en amarillo, en la parte de abajo de la ventana  
+4. Te aparecerá el resultado en amarillo, en la parte de abajo de la ventana  
 
 ![resultado](https://github.com/crikan/BigCalq/blob/master/imagenes/Captura4.JPG)
 
