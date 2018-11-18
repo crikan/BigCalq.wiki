@@ -17,3 +17,7 @@ Te aparecerá el resultado en amarillo, en la parte de abajo de la ventana
 * en caso de haber sido introducidos caracteres no numéricos, te saldrá un mensaje como éste:
 
 ![No es un número](https://github.com/crikan/BigCalq/blob/master/imagenes/Captura2.JPG)
+
+***
+
+Vuelve al [inicio](https://github.com/crikan/BigCalq/wiki)
