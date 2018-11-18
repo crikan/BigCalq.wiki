@@ -15,7 +15,7 @@ Pasos a seguir:
 
 ![resultado](https://github.com/crikan/BigCalq/blob/master/imagenes/Captura4.JPG)
 
-* en caso de haber sido introducidos caracteres no numéricos, te saldrá un mensaje como éste:
+* en caso de haber sido introducidos caracteres no numéricos o que no haya números en ninguna de las dos casillas, te saldrá un mensaje como éste:
 
 ![No es un número](https://github.com/crikan/BigCalq/blob/master/imagenes/algunnum.JPG)
 
