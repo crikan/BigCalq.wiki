@@ -7,3 +7,5 @@ En caso de pulsar sobre el botón "raíz cuadrada"
 Saldrá el siguiente mensaje:
 
 ![no disponible](https://github.com/crikan/BigCalq/blob/master/imagenes/Captura7.JPG)
+***
+Vuelve al [inicio](https://github.com/crikan/BigCalq/wiki/Home)
