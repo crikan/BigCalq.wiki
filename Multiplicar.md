@@ -5,7 +5,7 @@ Pasos a seguir:
 2. Introduce un número en la segunda casilla
 3. Pulsa sobre el botón "multiplicar" 
 
-![sumar](https://github.com/crikan/BigCalq/blob/master/imagenes/multi.JPG)
+![multiplicar](https://github.com/crikan/BigCalq/blob/master/imagenes/multi.JPG)
 
 Te aparecerá el resultado en amarillo, en la parte de abajo de la ventana  
 
