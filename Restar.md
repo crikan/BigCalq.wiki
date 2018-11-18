@@ -5,9 +5,9 @@ Pasos a seguir:
 2. Introduce un número en la segunda casilla
 3. Pulsa sobre el botón "restar" 
 
-![sumar](https://github.com/crikan/BigCalq/blob/master/imagenes/resta.JPG)
+![restar](https://github.com/crikan/BigCalq/blob/master/imagenes/resta.JPG)
 
-Te aparecerá el resultado en amarillo, en la parte de abajo de la ventana  
+4. Te aparecerá el resultado en amarillo, en la parte de abajo de la ventana  
 
 ![resultado](https://github.com/crikan/BigCalq/blob/master/imagenes/Captura4.JPG)
 
