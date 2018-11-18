@@ -20,4 +20,4 @@ Te aparecerá el resultado en amarillo, en la parte de abajo de la ventana
 
 ***
 
-Vuelve al [inicio](https://github.com/crikan/BigCalq/wiki)
+Vuelve al [inicio](https://github.com/crikan/BigCalq/wiki/Inicio)
